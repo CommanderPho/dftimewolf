@@ -44,6 +44,11 @@ uv run dftimewolf -h
 uv run dftimewolf plaso_ts "C:\path\to\evidence" --incident_id 12345
 
 
+
+uv run dftimewolf plaso_ts "C:\Users\pho\repos" --incident_id 1340
+
+
+
 uv run dftimewolf plaso_ts "H:\TEMP\Spike3DEnv_ExploreUpgrade\Spike3DWorkEnv\Spike3D\EXTERNAL" --incident_id 1339
 ```
 

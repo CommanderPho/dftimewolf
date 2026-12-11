@@ -108,3 +108,4 @@ dftimewolf/user_config.py
 *.code-workspace
 
 .vscode
+desktop.ini
